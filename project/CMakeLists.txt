@@ -36,6 +36,13 @@ set( OFX_ADDONS_ACTIVE
         #        ofxOpenCv
         #        ofxSvg
         #        ofxEmscripten (untested)
+        # --- ofRasp spine addons ------------------------
+        #        ofxEnTT
+        #        ofxFft
+        #        ofxImGui
+        #        ofxEnTTKit
+        #        ofxEnTTInspector
+        #        ofxRasp
                 )
 
 # =========================================================================

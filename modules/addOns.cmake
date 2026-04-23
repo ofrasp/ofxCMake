@@ -13,7 +13,15 @@ OF_include_internal_addOn( ofxThreadedImageLoader )
 OF_include_internal_addOn( ofxAssimpModelLoader )
 OF_include_internal_addOn( ofxEmscripten )
 
-# --- EXTERNAL
+# --- EXTERNAL — ofRasp spine addons (order matters: dependencies first)
+OF_include_external_addOn( ofxEnTT )
+OF_include_external_addOn( ofxFft )
+OF_include_external_addOn( ofxImGui )
+OF_include_external_addOn( ofxEnTTKit )
+OF_include_external_addOn( ofxEnTTInspector )
+OF_include_external_addOn( ofxRasp )
+
+# --- EXTERNAL — other community addons
 OF_include_external_addOn( ofxTwistedRibbon )
 OF_include_external_addOn( ofxOneEuroFilter )
 OF_include_external_addOn( ofxFlowTools )
