@@ -1,5 +1,5 @@
 # ofxEnTTKit — ECS components and systems for openFrameworks types.
-# Depends on ofxEnTT.
+# Depends on ofxEnTT and ofxAssimpModelLoader.
 
 set( NAME_ADDON ofxEnTTKit )
 set( PATH_SRC   ${OF_DIRECTORY_ABSOLUTE}/addons/${NAME_ADDON}/src )
@@ -12,9 +12,10 @@ target_include_directories( ${NAME_ADDON} PUBLIC ${HEADERS_SOURCE} )
 
 target_compile_features( ${NAME_ADDON} PUBLIC cxx_std_17 )
 
-# ofxEnTTKit requires EnTT headers
-if( TARGET ofxEnTT )
-    target_link_libraries( ${NAME_ADDON} PUBLIC ofxEnTT )
-else()
-    message( WARNING "ofxEnTTKit: ofxEnTT target not found — add ofxEnTT to OFX_ADDONS_ACTIVE" )
-endif()
+foreach( _dep ofxEnTT ofxAssimpModelLoader )
+    if( TARGET ${_dep} )
+        target_link_libraries( ${NAME_ADDON} PUBLIC ${_dep} )
+    else()
+        message( WARNING "ofxEnTTKit: dependency '${_dep}' not found — add it to OFX_ADDONS_ACTIVE" )
+    endif()
+endforeach()

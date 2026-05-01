@@ -26,6 +26,12 @@ add_library(    ofxAssimpModelLoader
         STATIC
         ${OFX_ASSIMPIMAGELOADER_CPP} )
 
+target_include_directories( ofxAssimpModelLoader
+        PUBLIC
+        "${OF_DIRECTORY_ABSOLUTE}/addons/ofxAssimpModelLoader/src"
+        "${OF_DIRECTORY_ABSOLUTE}/addons/ofxAssimpModelLoader/libs/assimp/include"
+        "${OF_DIRECTORY_ABSOLUTE}/addons/ofxAssimpModelLoader/libs/assimp/include/assimp/Compiler" )
+
 # -----------------------------------------------------------------
 # --- Setting a compiled lib
 # -----------------------------------------------------------------

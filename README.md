@@ -1,11 +1,14 @@
 ![ofxCMake Logo](ofxCMake_Logo.jpg)
 
 # CMake for OpenFrameworks [Vers. 0.1]
+
 ## Quick Start Guide
+
 1. Clone into `of/addons/ofxCMake`
-2. In `ofxCMake/project/CMakeLists.txt` change the path of your OF folder. 
-3. Copy `ofxCMake/project/CMakeLists.txt` into your project folder
-4. Open with CLion or compile via terminal
+2. Copy `ofxCMake/project/CMakeLists.txt` into your project folder
+3. Open with CLion or compile via terminal
+
+> In `ofxCMake/project/CMakeLists.txt` you can update the path of your OF folder. 
 
 ## Discription
 CMake is a meta build system, so it can generate different build systems like Visual Studio Projects, xCode, make etc. It can also create installers like DEB, RPM and MSI. 

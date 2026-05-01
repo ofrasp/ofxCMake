@@ -1,5 +1,5 @@
 # ofxEnTTInspector — ImGui inspector panels for ECS components.
-# Depends on ofxEnTTKit and ofxImGui.
+# Depends on ofxEnTTKit, ofxImGui, and ofxImGuiFileDialog.
 
 set( NAME_ADDON ofxEnTTInspector )
 set( PATH_SRC   ${OF_DIRECTORY_ABSOLUTE}/addons/${NAME_ADDON}/src )
@@ -12,7 +12,7 @@ target_include_directories( ${NAME_ADDON} PUBLIC ${HEADERS_SOURCE} )
 
 target_compile_features( ${NAME_ADDON} PUBLIC cxx_std_17 )
 
-foreach( _dep ofxEnTT ofxEnTTKit ofxImGui )
+foreach( _dep ofxEnTT ofxEnTTKit ofxImGui ofxImGuiFileDialog )
     if( TARGET ${_dep} )
         target_link_libraries( ${NAME_ADDON} PUBLIC ${_dep} )
     else()
